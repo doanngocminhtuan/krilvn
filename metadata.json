@@ -1,0 +1,6 @@
+{
+  "name": "Vực Sâu",
+  "description": "Trò chơi đố vui độ hiếm theo chủ đề đại dương bằng tiếng Việt — đáp án càng hiếm, bạn lặn càng sâu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
